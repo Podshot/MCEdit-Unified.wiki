@@ -1,4 +1,4 @@
-# Work in Progress
+These steps will detail how to run Khroki/MCEdit-Unified from source, on Mac OS X 10.10.
 
 The first step is to clone the repository
 
