@@ -75,11 +75,16 @@ and importing PyGame
 import pygame
 ```
 
-You're so close. But there's one last step.
+Once PyGame is working, install pip (if you don't already have it)
 
 ```bash
 sudo easy_install pip
-sudo pip install pyopengl
+```
+
+And use pip to install PyOpenGL, 
+
+```bash
+sudo pip install pyopengl pyyaml
 ```
 
 Now, in Finder open MCEdit-Unified (that you cloned earlier), and double click `mcedit.command`. If you receive a permissions error, type (with trailing space) `chmod +x `, drag `mcedit.command` into the terminal window, and hit enter.
