@@ -39,7 +39,7 @@ sudo python config.py
 It should show you a list of items and indicate wether it found them or not. Compare the list to the one presented here
 
 * Framework SDL - Download the OS X Disk Image (.dmg) for version 1.2 from [libsdl.org](https://www.libsdl.org/download-1.2.php), and copy the included `SDL.framework` into `/Library/Frameworks`
-* Framework SDL_ttf - 
+* Framework SDL_ttf - **I DONT KNOW HOW TO INSTALL THIS AND ITS REQUIRED :cry: **
 * Framework SDL_image - 
 * Framework SDL_mixer - 
 * Framework smpeg - Not required
