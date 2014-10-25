@@ -38,10 +38,48 @@ sudo python config.py
 
 It should show you a list of items and indicate wether it found them or not. Compare the list to the one presented here
 
-* Framework SDL
+* Framework SDL - Download the OS X Disk Image (.dmg) for version 1.2 from [libsdl.org](https://www.libsdl.org/download-1.2.php), and copy the included `SDL.framework` into `/Library/Frameworks`
+* Framework SDL_ttf - 
+* Framework SDL_image - 
+* Framework SDL_mixer - 
+* Framework smpeg - Not required
+* PNG - Use `brew install libpng` to install
+* JPEG - Use `brew install libjpeg` to install
+* SCRAP - Not required, however copy/paste will not work without it. At this time we cannot locate a version that builds on the latest OS X versions.
+* PORTMIDI - Not required
+* Framework CoreMidi - 
 
-To build...
+You aren't done yet, even if all your dependencies are installed, including XQuartz, it still won't work. Use the following command to make XQuartz readable. This makes a symbolic link to XQuartz at the location where PyGame expects it.
+
+```bash
+sudo ln -s /opt/X11/include/X11 /usr/local/include/X11
+```
+
+Ok, last step. I promise. Download [scale_mmx64.c](http://khroki.github.io/MCEdit-Unified/scale_mmx64.c) and put it in `pygame-1.9.1release/src`, replacing the one included in PyGame.
+
+Now, you can _try_ to build. Make sure you've `cd`ed into `pygame-1.9.1release`
 
 ```bash
 sudo python setup.py install
 ```
+
+You can test that its installed by opening Python
+
+```bash
+python
+```
+
+and importing PyGame
+
+```python
+import pygame
+```
+
+You're so close. But there's one last step.
+
+```bash
+sudo easy_install pip
+sudo pip install pyopengl
+```
+
+Now, in Finder open MCEdit-Unified (that you cloned earlier), and double click `mcedit.command`. If you receive a permissions error, type (with trailing space) `chmod +x `, drag `mcedit.command` into the terminal window, and hit enter.
