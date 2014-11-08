@@ -5,7 +5,8 @@ MCEdit is a versatile map editor, designed for moving blocks from one level to a
 Want to help out with coding and submit patches and bugfixes? Be sure to read [Contributing](https://github.com/Khroki/MCEdit-Unified/blob/master/CONTRIBUTING.md) first.
 
 ***
+**Quick Links**<br>
 [Contributors](https://khroki.github.io/MCEdit-Unified/contributors.html)<br>
 [About](https://khroki.github.io/MCEdit-Unified/about.html)<br>
-FAQ<br>
+[FAQ](https://github.com/Khroki/MCEdit-Unified/wiki/FAQ)<br>
 Troubleshooting
