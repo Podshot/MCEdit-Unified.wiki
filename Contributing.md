@@ -1,3 +1,4 @@
+Go here for more on [Contributing](https://github.com/Khroki/MCEdit-Unified/blob/master/CONTRIBUTING.md) to MCEdit.
 ## License
 **Note: MCEdit-Unified is the same program (with updates) so no License/s or Laws were broken as of the creation date of MCEdit-Unifed.**<br><br>
 MCEdit is an open-source project. We ask that all contributions be licensed under the permissive ISC license:
