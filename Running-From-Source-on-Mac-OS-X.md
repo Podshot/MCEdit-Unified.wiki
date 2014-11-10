@@ -39,13 +39,13 @@ sudo python config.py
 It should show you a list of items and indicate wether it found them or not. Compare the list to the one presented here
 
 * Framework SDL - Download the OS X Disk Image (.dmg) for version 1.2 from [libsdl.org](https://www.libsdl.org/download-1.2.php), and copy the included `SDL.framework` into `/Library/Frameworks`
-* Framework SDL_ttf - I DONT KNOW HOW TO INSTALL THIS AND ITS REQUIRE :cry:
-* Framework SDL_image - 
-* Framework SDL_mixer - 
+* Framework SDL_ttf - http://www.libsdl.org/projects/SDL_ttf/
+* Framework SDL_image - http://www.libsdl.org/projects/SDL_image/
+* Framework SDL_mixer - http://www.libsdl.org/projects/SDL_mixer/
 * Framework smpeg - Not required
 * PNG - Use `brew install libpng` to install
 * JPEG - Use `brew install libjpeg` to install
-* SCRAP - Not required, however copy/paste will not work without it. At this time we cannot locate a version that builds on the latest OS X versions.
+* SCRAP - Not required, however copy/pasting text will not work without it. At this time we cannot locate a version that builds on the latest OS X versions.
 * PORTMIDI - Not required
 * Framework CoreMidi - 
 
@@ -81,10 +81,10 @@ Once PyGame is working, install pip (if you don't already have it)
 sudo easy_install pip
 ```
 
-And use pip to install PyOpenGL, 
+And use pip to install the remaining dependencies
 
 ```bash
-sudo pip install pyopengl pyyaml
+sudo pip install pyopengl pyyaml pillow
 ```
 
 Now, in Finder open MCEdit-Unified (that you cloned earlier), and double click `mcedit.command`. If you receive a permissions error, type (with trailing space) `chmod +x `, drag `mcedit.command` into the terminal window, and hit enter.
