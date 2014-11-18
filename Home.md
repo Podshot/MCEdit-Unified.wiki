@@ -9,4 +9,8 @@ Want to help out with coding and submit patches and bugfixes? Be sure to read [C
 [Contributors](https://khroki.github.io/MCEdit-Unified/contributors.html)<br>
 [About](https://khroki.github.io/MCEdit-Unified/about.html)<br>
 [FAQ](https://github.com/Khroki/MCEdit-Unified/wiki/FAQ)<br>
-Troubleshooting
+Troubleshooting (Coming Soon)<br>
+*Note: please read the translation text first before you begin translating, also you need a [github](http://github.com/) account in order to summit a translation, thanks.*<br>
+[Translation Text](https://github.com/Khroki/MCEdit-Unified/blob/master/TRANSLATION.txt)<br>
+[Template](https://github.com/Khroki/MCEdit-Unified/blob/master/lang/template.trn)<br>
+[Original MCEdit Fourm(codewarrior's)](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-tools/1260525-mcedit-minecraft-world-editor-now-open-source)
