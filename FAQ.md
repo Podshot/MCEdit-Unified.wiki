@@ -1,7 +1,7 @@
 ### Does MCEdit-Unified work?
 Yes.
 ### Does MCEdit-Unified get updated?
-Yes all the time(whenever we get to it, we have lives too you know!)
+Yes all the time(whenever we get to it, we have lives too you know!). Click [here](https://khroki.github.io/MCEdit-Unified/) to get the latest update.
 ### Is MCEdit-Unified compatible with Anvil?
 Yes.
 ### When I unzip MCEdit-Unified, I can't find any program to run.
@@ -24,5 +24,7 @@ When you click "Save & Quit to Title", Minecraft doesn't completely quit out of 
 MCEdit currently works with all formats of Minecraft world more or less, from Classic to Anvil. The operation of MCEdit is usually unrelated to the version of Minecraft and Java.
 ### Does MCEdit-Unified work with Linux?
 Yes, but you will need to run from source. The process is extremely simple with Linux, there is a guide in the README. Alternatively you can install [Wine](https://www.winehq.org/), and it will work with some distributions of Ubuntu.
+### Does MCEdit-Unified work with Mac and Windows?
+Yes, both actually, click [here](https://khroki.github.io/MCEdit-Unified/) to get the latest update.
 ### I'm trying to create chunks in the Nether but it doesn't work?
 The vanilla Minecraft server was changed to only generate Nether and End chunks if a player is present in those areas.
