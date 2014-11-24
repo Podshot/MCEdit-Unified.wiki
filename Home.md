@@ -6,6 +6,7 @@ Want to help out with coding and submit patches and bugfixes? Be sure to read [C
 
 ***
 **Quick Links**<br>
+[Latest Version](https://khroki.github.io/MCEdit-Unified/)<br>
 [Contributors](https://khroki.github.io/MCEdit-Unified/contributors.html)<br>
 [About](https://khroki.github.io/MCEdit-Unified/about.html)<br>
 [FAQ](https://github.com/Khroki/MCEdit-Unified/wiki/FAQ)<br>
