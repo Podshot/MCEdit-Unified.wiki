@@ -27,6 +27,6 @@ Yes, but you will need to run from source. The process is extremely simple with 
 ### Does MCEdit-Unified work with Mac and Windows?
 Yes, both actually, click [here](https://khroki.github.io/MCEdit-Unified/) to get the latest update.
 ### Help, my MCEdit-Unified isn't working/running properly.
-[Click here](https://github.com/Khroki/MCEdit-Unified/wiki/Help,-my-MCEdit-Unified-isn't-working-running-properly.) for more infomation
+[Click here](https://github.com/Khroki/MCEdit-Unified/wiki/Troubleshooting) for more infomation
 ### I'm trying to create chunks in the Nether but it doesn't work?
 The vanilla Minecraft server was changed to only generate Nether and End chunks if a player is present in those areas.
