@@ -26,5 +26,7 @@ MCEdit currently works with all formats of Minecraft world more or less, from Cl
 Yes, but you will need to run from source. The process is extremely simple with Linux, there is a guide in the README. Alternatively you can install [Wine](https://www.winehq.org/), and it will work with some distributions of Ubuntu.
 ### Does MCEdit-Unified work with Mac and Windows?
 Yes, both actually, click [here](https://khroki.github.io/MCEdit-Unified/) to get the latest update.
+### Help, my MCEdit-Unified isn't working/running properly.
+[Click here](https://github.com/Khroki/MCEdit-Unified/wiki/Help,-my-MCEdit-Unified-isn't-working-running-properly.) for more infomation
 ### I'm trying to create chunks in the Nether but it doesn't work?
 The vanilla Minecraft server was changed to only generate Nether and End chunks if a player is present in those areas.
