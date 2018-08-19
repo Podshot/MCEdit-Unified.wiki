@@ -1,4 +1,4 @@
-Go here for more on [Contributing](https://github.com/Khroki/MCEdit-Unified/blob/master/CONTRIBUTING.md) to MCEdit.
+Go here for more on [Contributing](https://github.com/Podshot/MCEdit-Unified/blob/master/CONTRIBUTING.md) to MCEdit.
 ## License
 **Note: MCEdit-Unified is the same program (with updates) so no License/s or Laws were broken as of the creation date of MCEdit-Unifed.**<br><br>
 MCEdit is an open-source project. We ask that all contributions be licensed under the permissive ISC license:
@@ -11,7 +11,7 @@ MCEdit is an open-source project. We ask that all contributions be licensed unde
 A compatible license such as the [MIT](http://opensource.org/licenses/mit-license.php) or the [new BSD](http://opensource.org/licenses/bsd-license.php) license is acceptable, but we prefer they only be used when including code already written by third parties. Use the ISC license above when writing new code for MCEdit.
 
 ## Before you begin
-Before hacking away at the code, you should [open a new issue](https://github.com/Khroki/MCEdit-Unified/issues) to discuss the changes you want to make. It's possible that the work you want to do is already being done by someone else or is otherwise redundant, or that the feature you want to add doesn't fit with the project's goals.
+Before hacking away at the code, you should [open a new issue](https://github.com/Podshot/MCEdit-Unified/issues) to discuss the changes you want to make. It's possible that the work you want to do is already being done by someone else or is otherwise redundant, or that the feature you want to add doesn't fit with the project's goals.
 
 If you're making a few changes for your own personal use, you can go ahead and send a pull request without opening an issue first. Even if it's not eventually accepted into master, others will be able to try out your changes and give you feedback on them.
 
