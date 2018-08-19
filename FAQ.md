@@ -1,19 +1,19 @@
 ### Does MCEdit-Unified work?
 Yes.
 ### Does MCEdit-Unified get updates?
-Yes all the time (whenever we get to it, we have lives too you know!). Click [here](https://khroki.github.io/MCEdit-Unified/) to get the latest update.
+Yes all the time (whenever we get to it, we have lives too you know!). Click [here](https://www.mcedit-unified.net/) to get the latest update.
 ### Is MCEdit-Unified compatible with Anvil?
 Yes.
 ### Does MCEdit-Unified work with any Minecraft version including modded (forge) versions?
-MCEdit-Unified currently only works with vanilla versions. Mod support is only available for [mcedit 2](mcedit.com) (not done by us) as an alpha. MCEdit-Unified may support modded Minecraft one day, possibly.
+MCEdit-Unified currently only works with vanilla versions. Mod support is only available for [mcedit 2](http://mcedit.net) (not done by us) as an alpha. MCEdit-Unified may support modded Minecraft one day, possibly.
 ### What OS do I need to run MCEdit-Unified?
 Mac OS X (10.9 or later), Windows XP (Windows 7 or later, preferred), and any Linux distros.
-Click [here](https://khroki.github.io/MCEdit-Unified/) to download.
+Click [here](https://www.mcedit-unified.net/) to download.
 ### Help, MCEdit-Unified isn't working/running properly.
-[Click here](https://github.com/Khroki/MCEdit-Unified/wiki/Troubleshooting) for more infomation. Also you can sumbit an issue [here](https://github.com/Khroki/MCEdit-Unified/issues)
+[Click here](https://github.com/Podshot/MCEdit-Unified/wiki/Troubleshooting) for more infomation. Also you can sumbit an issue [here](https://github.com/Podshot/MCEdit-Unified/issues)
 
 ~~### When I unzip MCEdit-Unified, I can't find any program to run.<br>
-Did you download the source files by mistake? Try [downloading](https://khroki.github.io/MCEdit-Unified/) again. Also, ensure you download the right version for your OS, e.g. don't download the Mac version for your Windows computer.~~ Now its in a self-extracting program, you're welcome.
+Did you download the source files by mistake? Try [downloading](https://www.mcedit-unified.net/) again. Also, ensure you download the right version for your OS, e.g. don't download the Mac version for your Windows computer.~~ Now its in a self-extracting program, you're welcome.
 ### Can I use MCEdit-Unified to edit anything besides the landscape?
 No. MCEdit-Unified does not natively support to edit anything, besides the landscape, on Anvil maps. You can use filters designed to make/create/easily make something that would normally take awhile while in game.
 From v.1.3.0.0 NBTEdit has been fully integrated. You can use these guy's filters to help you:
