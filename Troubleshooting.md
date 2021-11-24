@@ -11,6 +11,8 @@ For Mac OSX:<br>
 4. If you are on Windows:<br>
 *Open up Command Prompt either by typing cmd into the run or if on windows 8,8.1 right click the windows key and click command prompt.<br>
 5. On MacOSX:<br>
+*Open a terminal and 'cd /Applications/MCEdit\ 2.app/Contents/MacOS/'
+'./MCEdit\ 2'
 6. Insert the program 'mcedit.exe' into the prompt and hit enter and take a screen shot of the prompt and make an issue stating whats wrong and we'll get a fix or tell you what is the problem.<br>
 
 ##### Note: This page will be more clearer over time please pardon us if something isn't right, thank you.
